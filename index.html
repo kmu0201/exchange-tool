@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://open.er-api.com https://api.frankfurter.dev https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>오늘 환율 계산기 · 환전 우대율 80%·90% 절약액, 해외결제 카드 수수료 비교 | 모두닷</title>
+<meta name="description" content="오늘 환율(달러·유로·엔) 조회와 3개월 흐름, 환전 우대율 80·90% 절약액, 해외결제 카드 수수료 비교를 한 화면에서 계산하세요.">
+<meta name="keywords" content="오늘 환율, 환율, 환율조회, 원달러 환율, 100엔당 환율, 위안 환율, 유로 환율, 환율 계산, 환율 계산기, 환전 우대율, 환전 수수료, 우대율 계산, 해외결제 수수료, 해외 카드 수수료, 트래블카드, DCC, 환율 흐름, 3개월 환율 차트, 목표 환율, 관심 통화">
+<meta name="robots" content="index, follow">
+<meta name="naver-site-verification" content="36eb4d90d951748e21d0219fbfd9220ceeafe987" />
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://exchange.modudot.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="오늘 환율 계산기 · 환전 우대율 80%·90% 절약액, 해외결제 카드 수수료 비교 | 모두닷">
+<meta property="og:description" content="오늘 환율(달러·유로·엔) 조회와 3개월 흐름, 환전 우대율 80·90% 절약액, 해외결제 카드 수수료 비교를 한 화면에서 계산하세요.">
+<meta property="og:url" content="https://exchange.modudot.com/">
+<meta property="og:image" content="https://exchange.modudot.com/icon-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오늘 환율 계산기 · 환전 우대율 80%·90% 절약액, 해외결제 카드 수수료 비교 | 모두닷">
+<meta name="twitter:description" content="오늘 환율(달러·유로·엔) 조회와 3개월 흐름, 환전 우대율 80·90% 절약액, 해외결제 카드 수수료 비교를 한 화면에서 계산하세요.">
+<meta name="twitter:image" content="https://exchange.modudot.com/icon-512.png">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=11">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://exchange.modudot.com/#app",
+      "name": "오늘 환율 — 모두닷 환율 정보",
+      "url": "https://exchange.modudot.com/",
+      "description": "미국 달러·일본 엔(100엔당)·중국 위안·유로 등 주요 통화 환율과 기준일, 3개월 흐름 차트, 목표 환율, 환율 계산, 환전 우대율 절약액과 해외결제 카드 수수료 비교를 브라우저에서 보여 주는 무료 환율 정보 도구",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "관심 통화 환율 카드 — 미국 달러, 일본 엔(100엔당), 중국 위안, 유로 등 14개 통화, 고정 순서 저장",
+        "환율 계산 — 원→외화, 외화→원 양방향 환산과 금액 프리셋",
+        "3개월 환율 흐름 차트 — 유럽중앙은행(ECB) 기준 영업일 시계열, 최근값·최고·최저·평균",
+        "목표 환율 — 통화·목표값·이상/이하 조건 저장, 도달·미도달 표시",
+        "환전 우대율 절약액 계산 — 통화·금액·매매기준율·스프레드와 우대율(0·50·80·90·100%)별 실제 수수료·절약액 비교",
+        "해외결제 카드 수수료 비교 — 국제브랜드·카드사 해외서비스 수수료와 수수료 0% 트래블카드의 예상 원화 청구액 차이",
+        "3개월 평균 대비 높낮이와 환전·카드·과세환율 팁"
+      ],
+      "isPartOf": { "@type": "WebSite", "@id": "https://modudot.com/#website", "name": "모두닷", "alternateName": ["modudot", "modudot.com"], "url": "https://modudot.com/" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://exchange.modudot.com/#website",
+      "url": "https://exchange.modudot.com/",
+      "name": "오늘 환율 · 모두닷",
+      "inLanguage": "ko-KR",
+      "publisher": { "@type": "Organization", "@id": "https://modudot.com/#organization", "name": "모두닷", "alternateName": ["modudot", "modudot.com"], "url": "https://modudot.com/" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://exchange.modudot.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "환율은 어디서 가져오고 얼마나 자주 바뀌나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "1차로 open.er-api.com(ExchangeRate-API 무료 엔드포인트)에서 매일 갱신되는 KRW 기준 환율을 불러오고, 연결되지 않으면 유럽중앙은행(ECB) 기준 환율을 제공하는 frankfurter.dev를 씁니다. 둘 다 실패하면 이 기기에 저장해 둔 마지막 환율을 기준일과 함께 ‘실시간 아님’으로 표시합니다. 임의의 숫자를 만들어 보여 주지 않아요." }
+        },
+        {
+          "@type": "Question",
+          "name": "100엔당 환율은 무슨 뜻인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "일본 엔은 숫자가 작아서 한국에서는 100엔을 몇 원에 바꿀 수 있는지로 표시해요. 이 사이트의 엔화 카드와 환율 계산도 100엔당 원화 환율을 기준으로 보여 드립니다. 예를 들어 100엔당 820원이면 10,000엔은 82,000원이에요." }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 끊기거나 환율 서버에 문제가 생기면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "불러오기에 실패하면 이 기기의 localStorage에 저장해 둔 마지막 성공 환율을 기준일과 함께 보여 주고 ‘실시간 아님’ 배지를 붙입니다. 저장된 환율도 없으면 계산 결과를 만들지 않고 불러오지 못했다고 안내합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "3개월 흐름 차트와 평균은 어떤 데이터인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "유럽중앙은행(ECB) 기준 환율을 frankfurter.dev에서 최근 3개월(영업일) 구간으로 받아 직접 SVG 그래프로 그립니다. ECB는 주말과 공휴일에 고시하지 않아 그날은 점이 없고, 평균·최고·최저도 그 영업일 데이터로만 계산합니다. 차트를 불러오지 못하면 가짜 그래프 없이 안내 문구만 보여 줍니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "관심 통화 고정과 목표 환율은 어디에 저장되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "관심 통화 목록·고정 순서와 목표 환율(최대 10개)은 이 브라우저의 localStorage에만 저장되며 서버로 전송되지 않습니다. 목표 환율은 현재 환율과 비교해 도달·미도달 배지를 보여 주고, 환율 데이터가 없으면 ‘기준일 데이터 없음’으로 표시합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "주말이나 공휴일에 보이는 환율은 언제 기준인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "유럽중앙은행(ECB) 기준 환율은 영업일에만 고시되므로 주말·공휴일에는 직전 영업일(보통 금요일) 환율이 그대로 이어집니다. 카드의 기준일과 차트의 마지막 날짜를 함께 확인해 주세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "해외직구 세금도 이 환율로 계산하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 해외직구 세금은 시장 환율이 아니라 관세청이 매주 고시하는 과세환율(일요일~토요일 적용)로 계산합니다. 이 사이트의 환율은 참고용 시장 환율이니 세액은 관세청 유니패스의 주간환율과 예상세액 조회에서 확인하세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "환율 계산은 어떻게 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "금액을 입력하고 통화를 고르면 외화→원, 원→외화 두 방향으로 바로 환산합니다. 금액 프리셋 칩(10·100·1,000 또는 1만·10만·50만·100만)을 누르면 빠르게 바꿀 수 있고, 일본 엔은 100엔당 기준 설명을 함께 보여 줍니다. 계산에는 화면에 표시 중인 환율(또는 마지막 저장 환율)이 쓰입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "환전 우대율 90%는 실제로 얼마나 아끼는 건가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "우대율 90%는 환율을 90% 깎아 준다는 뜻이 아니라 은행이 매매기준율에 붙이는 환전 수수료(스프레드)의 90%를 면제해 준다는 뜻이에요. 예를 들어 매매기준율 1,300원, 스프레드 1.75%인 미국 달러 1,000달러를 살 때 우대가 없으면 수수료가 22,750원이지만 90% 우대를 받으면 2,275원만 내고 20,475원을 아낍니다. 위 환전 우대율 절약액 계산기에서 통화와 금액을 바꿔 바로 확인할 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "해외결제 때 원화로 결제하면 왜 손해일 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "해외 가맹점에서 원화로 청구하는 DCC(자국통화결제)를 고르면 국제브랜드 환율 대신 가맹점이 정한 환율과 수수료가 붙어 같은 물건도 더 비싸게 결제될 수 있어요. 결제 단말에 원화 금액이 표시돼도 현지 통화 결제를 선택하는 편이 일반적으로 유리하며, 해외결제 카드 수수료는 국제브랜드 수수료와 카드사 해외서비스 수수료를 합쳐 계산하세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "수수료 0% 트래블카드는 일반 카드와 뭐가 다른가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "일반 신용카드는 해외에서 쓰면 국제브랜드 수수료(보통 1.0~1.1%)와 카드사 해외서비스 수수료(보통 0.18~0.25%)가 붙어 결제 금액의 약 1.2~1.3%가 더 청구돼요. 트래블월렛·트래블로그 같은 트래블카드는 이런 해외결제 수수료를 면제하는 대신 충전 시점 환율과 스프레드, 이용 조건이 상품마다 다르니 함께 비교해 보세요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/" aria-current="page">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-exchange-rate.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">오늘 환율 홈</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-exchange-rate.html">환율 읽는 법·환전 우대 가이드</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-rates">
+  <div class="wrap hero-inner">
+    <h1>오늘 환율</h1>
+    <p class="rate-status"><span class="rate-dot loading" id="rate-dot" aria-hidden="true"></span><span id="rate-status">환율 불러오는 중…</span></p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-top" aria-hidden="true"></div></div>
+  <!-- ① 관심 통화 환율 카드 -->
+  <section class="section rates-section" id="rates" aria-labelledby="rates-title">
+    <div class="wrap">
+      <div class="sel-head rates-head">
+        <h2 id="rates-title">관심 통화 환율</h2>
+        <div class="rate-meta">
+          <span class="local-chip is-muted" id="source-badge">불러오는 중</span>
+          <span class="rate-date-text" id="rate-date"></span>
+          <button type="button" class="btn tiny" id="refresh-rates">↻ 새로고침</button>
+        </div>
+      </div>
+      <div class="rate-banner" id="rate-banner" role="status" aria-live="polite" hidden></div>
+      <div class="rate-cards" id="rate-cards" aria-live="polite"></div>
+      <details class="add-cur">
+        <summary>＋ 통화 추가 · 고정 <span class="add-cur-count" id="interest-count">4개</span></summary>
+        <p class="field-hint">관심 통화로 넣을 통화를 누르세요. 카드의 고정 버튼을 누르면 맨 위로 올라옵니다.</p>
+        <div class="chip-row" id="picker-chips" role="group" aria-label="관심 통화 고르기"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ② 환율 계산 (수동 환산) -->
+  <section class="section" id="convert" aria-labelledby="convert-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <h2 id="convert-title">환율 계산</h2>
+      </div>
+      <div class="panel convert-panel">
+        <div class="convert-top">
+          <div class="field-group">
+            <label for="convert-currency">통화</label>
+            <select id="convert-currency"></select>
+          </div>
+          <button type="button" class="btn convert-swap" id="convert-swap" aria-label="환산 방향 바꾸기">⇄ 외화 → 원</button>
+        </div>
+        <div class="field-group">
+          <label for="convert-amount" id="convert-amount-label">바꿀 금액 (미국 달러)</label>
+          <div class="amount-wrap">
+            <input type="text" id="convert-amount" inputmode="decimal" autocomplete="off" placeholder="금액">
+            <span class="amount-unit" id="convert-amount-unit">USD</span>
+          </div>
+          <div class="chip-row" id="convert-presets" role="group" aria-label="금액 빠른 선택"></div>
+        </div>
+        <div class="convert-out" role="status" aria-live="polite">
+          <p class="convert-result" id="convert-result"></p>
+          <p class="convert-detail" id="convert-detail"></p>
+          <p class="convert-jpy-note" id="convert-jpy-note" hidden></p>
+        </div>
+        <p class="field-hint">계산에는 화면에 표시 중인 환율(또는 마지막 저장 환율)을 씁니다. 실제 환전·결제 금액은 은행·카드사 환율과 수수료에 따라 달라요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 환전 우대율 절약액 · 해외결제 카드 수수료 계산 -->
+  <section class="section" id="fees" aria-labelledby="fees-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="fees-title">환전 우대율·해외결제 수수료 계산</h2>
+          <p>위 환율 계산기와 같은 오늘 환율로, 실제로 내는 수수료와 아끼는 금액을 바로 비교해요.</p>
+        </div>
+      </div>
+
+      <article class="panel fee-panel" id="fx-discount" aria-labelledby="discount-title">
+        <h3 id="discount-title">환전 우대율 절약액 계산</h3>
+        <div class="fee-form fee-form-discount">
+          <div class="field-group">
+            <label for="discount-currency">통화</label>
+            <select id="discount-currency"></select>
+          </div>
+          <div class="field-group">
+            <label for="discount-amount" id="discount-amount-label">환전 금액 (외화)</label>
+            <div class="amount-wrap">
+              <input type="text" id="discount-amount" inputmode="decimal" autocomplete="off" placeholder="금액">
+              <span class="amount-unit" id="discount-amount-unit">USD</span>
+            </div>
+            <div class="chip-row" id="discount-mode" role="group" aria-label="금액 입력 방향">
+              <button type="button" class="chip is-active" data-mode="foreign" aria-pressed="true">외화로 입력</button>
+              <button type="button" class="chip" data-mode="krw" aria-pressed="false">원화로 입력</button>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="discount-rate">매매기준율</label>
+            <div class="unit-input">
+              <input type="text" id="discount-rate" inputmode="decimal" autocomplete="off" placeholder="예: 1,333.33">
+              <span class="unit-input-suffix" id="discount-rate-unit">원 / 1달러</span>
+            </div>
+            <button type="button" class="btn tiny fee-reset" id="discount-rate-reset">↻ 시장 환율로 되돌리기</button>
+          </div>
+          <div class="field-group">
+            <label for="discount-spread">현찰 살 때 스프레드 (%)</label>
+            <div class="unit-input">
+              <input type="text" id="discount-spread" inputmode="decimal" autocomplete="off" placeholder="1.75">
+              <span class="unit-input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+        <div class="convert-out fee-out" role="status" aria-live="polite">
+          <p class="convert-result" id="discount-result"></p>
+          <p class="convert-detail" id="discount-detail"></p>
+          <div class="fee-table-wrap" id="discount-table-wrap" hidden>
+            <table class="fee-table" id="discount-table">
+              <caption class="sr-only">우대율별 실제 수수료와 0% 대비 절약액</caption>
+              <thead>
+                <tr><th scope="col">우대율</th><th scope="col">실제 수수료</th><th scope="col">0% 대비 절약</th></tr>
+              </thead>
+              <tbody id="discount-rows"></tbody>
+            </table>
+          </div>
+        </div>
+        <p class="field-hint">외화를 살 때(원화 → 외화) 기준이에요. 스프레드 기본값은 시중은행 대표 참고치(USD·JPY 1.75%, EUR 1.99%, CNY 5%)이며 은행·지점·통화마다 실제 수수료율이 달라요. 우대율은 이 수수료(스프레드)를 깎아 주는 비율이에요.</p>
+      </article>
+
+      <article class="panel fee-panel" id="card-fee" aria-labelledby="cardfee-title">
+        <h3 id="cardfee-title">해외결제 카드 수수료 비교</h3>
+        <div class="fee-form fee-form-card">
+          <div class="field-group">
+            <label for="cardfee-currency">결제 통화</label>
+            <select id="cardfee-currency"></select>
+          </div>
+          <div class="field-group">
+            <label for="cardfee-amount">결제 금액 (외화)</label>
+            <div class="amount-wrap">
+              <input type="text" id="cardfee-amount" inputmode="decimal" autocomplete="off" placeholder="금액">
+              <span class="amount-unit" id="cardfee-amount-unit">USD</span>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="cardfee-brand">국제브랜드 수수료 (%)</label>
+            <div class="unit-input">
+              <input type="text" id="cardfee-brand" inputmode="decimal" autocomplete="off" placeholder="예: 1.0" value="1.0">
+              <span class="unit-input-suffix">%</span>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="cardfee-issuer">카드사 해외서비스 수수료 (%)</label>
+            <div class="unit-input">
+              <input type="text" id="cardfee-issuer" inputmode="decimal" autocomplete="off" placeholder="예: 0.25" value="0.25">
+              <span class="unit-input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+        <div class="convert-out fee-out" role="status" aria-live="polite">
+          <p class="convert-result" id="cardfee-result" hidden></p>
+          <div class="cardfee-grid" id="cardfee-grid">
+            <div class="cardfee-box">
+              <span class="cardfee-label">일반 신용카드</span>
+              <strong class="cardfee-value" id="cardfee-general">–</strong>
+              <span class="cardfee-sub" id="cardfee-general-sub">수수료 –</span>
+            </div>
+            <div class="cardfee-box is-travel">
+              <span class="cardfee-label">트래블카드 (수수료 0%)</span>
+              <strong class="cardfee-value" id="cardfee-travel">–</strong>
+              <span class="cardfee-sub" id="cardfee-travel-sub">수수료 0원</span>
+            </div>
+          </div>
+          <p class="cardfee-diff" id="cardfee-diff" hidden></p>
+          <p class="convert-detail" id="cardfee-detail"></p>
+        </div>
+        <p class="field-hint">국제브랜드 수수료(예: Visa·Mastercard 1.0~1.1%)와 카드사 해외서비스 수수료(예: 0.18~0.25%)는 카드사·상품마다 달라요. 트래블월렛·트래블로그 등 수수료 0% 트래블카드(일반형)와 비교한 값이며, 카드 청구에는 전표 접수일 환율이 쓰이고 트래블카드도 충전 환율·스프레드가 다를 수 있어요.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-after-result" aria-hidden="true"></div></div>
+
+  <!-- ④ 환율 흐름 차트 -->
+  <section class="section" id="chart" aria-labelledby="chart-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="chart-title">환율 흐름</h2>
+          <p>최근 3개월(영업일) · <span id="chart-range">불러오는 중…</span></p>
+        </div>
+        <div class="chart-select-wrap">
+          <label class="sr-only" for="chart-currency">차트 통화</label>
+          <select id="chart-currency"></select>
+        </div>
+      </div>
+      <div class="panel chart-panel">
+        <p class="chart-loading" id="chart-loading">흐름 데이터를 불러오는 중…</p>
+        <p class="chart-error" id="chart-error" role="status" hidden></p>
+        <div class="chart-svg-wrap" id="chart-svg-wrap" hidden>
+          <svg id="chart-svg" viewBox="0 0 640 250" role="img" aria-label="최근 3개월 환율 흐름"></svg>
+        </div>
+        <div class="chart-stats" id="chart-stats"></div>
+        <p class="chart-note" id="chart-note" hidden>유럽중앙은행(ECB) 기준 환율이에요. ECB는 토·일·공휴일에 고시하지 않아 그날은 점이 없어요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 함께 보면 좋은 정보 -->
+  <section class="section" id="insights" aria-labelledby="insights-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <h2 id="insights-title">함께 보면 좋은 정보</h2>
+      </div>
+      <div class="insight-grid" id="insight-grid"></div>
+      <ul class="tip-list" id="tip-list">
+        <li class="tip-item">
+          <strong>환전 수수료 우대</strong>
+          <p>은행 앱·인터넷 환전을 이용하거나 환율 우대 쿠폰을 쓰면 환전 수수료를 덜 낼 수 있어요. 우대율과 시간은 은행·통화마다 다르니 거래 은행의 환전 수수료 공시에서 확인하세요. <a href="https://portal.kfb.or.kr/compare/foreign_exchange.php" target="_blank" rel="noopener noreferrer">은행연합회 환전수수료 비교공시</a></p>
+        </li>
+        <li class="tip-item">
+          <strong>해외 카드 결제 환율·수수료</strong>
+          <p>해외 카드 결제는 국제브랜드(Visa·Mastercard 등) 환율에 카드사의 환산·해외서비스 수수료가 더해져 청구돼요. 수수료율은 카드사와 상품마다 다르니 약관을 확인하세요. <a href="https://customer.crefia.or.kr/common/forward.xx?url=%2Fcustomer%2Fguard%2FguardCreditcardUseGuide5" target="_blank" rel="noopener noreferrer">여신금융협회 신용카드 이용자 가이드</a></p>
+        </li>
+        <li class="tip-item">
+          <strong>주말·공휴일의 기준일</strong>
+          <p>유럽중앙은행(ECB) 기준 환율은 영업일에만 고시돼요. 주말·공휴일에는 직전 영업일(보통 금요일) 환율이 그대로 쓰이고 차트에도 그날 점이 없어요. <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB euro reference rates</a></p>
+        </li>
+        <li class="tip-item">
+          <strong>해외직구 과세는 관세청 고시 환율로</strong>
+          <p>해외직구 세금은 이 사이트의 시장 환율이 아니라 관세청이 매주 고시하는 과세환율(일요일~토요일 적용)로 계산돼요. <a href="https://unipass.customs.go.kr/clip/com/bsopcomn/baseinfo/otsd/COM0101049Q.do" target="_blank" rel="noopener noreferrer">관세청 유니패스 주간환율 조회</a></p>
+        </li>
+      </ul>
+      <p class="tip-basis">팁 기준일 2026-12-28 · 각 기관 공식 안내를 확인해 정리했습니다.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <nav class="context-links" aria-label="함께 쓰면 좋은 도구">
+      <span class="context-links-title">함께 쓰면 좋은 도구</span>
+      <a href="https://calculator.modudot.com/overseas-stock-tax.html">해외주식 양도세 계산기</a>
+      <a href="https://calculator.modudot.com/yearend-card.html">연말정산 카드 25% 계산기</a>
+      <a href="https://calculator.modudot.com/duty-calc.html">해외직구 관부가세 계산기</a>
+    </nav>
+  </div>
+
+  <!-- ⑥ 목표 환율 -->
+  <section class="section" id="targets" aria-labelledby="targets-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="targets-title">목표 환율</h2>
+          <p>목표로 하는 환율을 저장해 두면 지금 도달했는지 배지로 알려 드려요. 이 브라우저에만 저장됩니다.</p>
+        </div>
+        <span class="local-chip is-muted" id="target-count">0 / 10개</span>
+      </div>
+      <div class="panel target-panel">
+        <div class="target-form">
+          <div class="field-group">
+            <label for="target-currency">통화</label>
+            <select id="target-currency"></select>
+          </div>
+          <div class="field-group">
+            <label for="target-op">조건</label>
+            <select id="target-op">
+              <option value="below">이하가 되면</option>
+              <option value="above">이상이 되면</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="target-value">목표 환율(원)</label>
+            <input type="text" id="target-value" inputmode="decimal" autocomplete="off" placeholder="예: 1300">
+          </div>
+          <button type="button" class="btn primary target-add" id="target-add">＋ 목표 추가</button>
+        </div>
+        <p class="field-hint">값은 원 단위예요. 일본 엔·베트남 동은 100단위당 원화 환율로 입력하세요. 최대 10개까지 저장됩니다.</p>
+        <p class="field-hint" id="target-msg" role="status" aria-live="polite"></p>
+        <p class="empty-note" id="target-empty">아직 저장한 목표 환율이 없어요.</p>
+        <ul class="target-list" id="target-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ 전체 통화 환율 보드 -->
+  <section class="section" id="all-rates" aria-labelledby="all-rates-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="all-rates-title">전체 통화 환율</h2>
+          <p>한국 원(KRW) 기준 · ‘더 보기’에 나머지 통화가 있어요.</p>
+        </div>
+      </div>
+      <ul class="board-list" id="board-main"></ul>
+      <details class="more-fold board-more" id="more-rates">
+        <summary id="more-rates-count">나머지 6개 통화 보기</summary>
+        <ul class="board-list" id="board-more"></ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- ⑧ 가이드 · FAQ -->
+  <section class="section seo-more" aria-label="가이드와 자주 묻는 질문">
+    <div class="wrap">
+      <div class="callout guide-link">
+        <h3>환율 읽는 법 · 100엔당 · 환전 우대 가이드</h3>
+        <p>100엔당 표기의 의미, 환전 수수료와 우대율 받는 방법, 해외 카드 결제 수수료, 주말 기준일, 직구 과세환율까지 정리했습니다. <a href="./guide-exchange-rate.html">환율 가이드 읽기 →</a></p>
+      </div>
+
+      <details class="more-fold" id="faq" open>
+        <summary><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.2 1-1.2 1.9"/><circle cx="12" cy="16.8" r=".6" fill="currentColor" stroke="none"/></svg> 자주 묻는 질문 11개</summary>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>환율은 어디서 가져오고 얼마나 자주 바뀌나요?</summary>
+            <div class="faq-a"><p>1차로 open.er-api.com(ExchangeRate-API 무료 엔드포인트)에서 매일 갱신되는 KRW 기준 환율을 불러오고, 연결되지 않으면 유럽중앙은행(ECB) 기준 환율을 제공하는 frankfurter.dev를 씁니다. 둘 다 실패하면 이 기기에 저장해 둔 마지막 환율을 기준일과 함께 ‘실시간 아님’으로 표시합니다. 임의의 숫자를 만들어 보여 주지 않아요.</p></div>
+          </details>
+          <details class="faq-item" open>
+            <summary>100엔당 환율은 무슨 뜻인가요?</summary>
+            <div class="faq-a"><p>일본 엔은 숫자가 작아서 한국에서는 100엔을 몇 원에 바꿀 수 있는지로 표시해요. 이 사이트의 엔화 카드와 환율 계산도 100엔당 원화 환율을 기준으로 보여 드립니다. 예를 들어 100엔당 820원이면 10,000엔은 82,000원이에요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>인터넷이 끊기거나 환율 서버에 문제가 생기면 어떻게 되나요?</summary>
+            <div class="faq-a"><p>불러오기에 실패하면 이 기기의 localStorage에 저장해 둔 마지막 성공 환율을 기준일과 함께 보여 주고 ‘실시간 아님’ 배지를 붙입니다. 저장된 환율도 없으면 계산 결과를 만들지 않고 불러오지 못했다고 안내합니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>3개월 흐름 차트와 평균은 어떤 데이터인가요?</summary>
+            <div class="faq-a"><p>유럽중앙은행(ECB) 기준 환율을 frankfurter.dev에서 최근 3개월(영업일) 구간으로 받아 직접 SVG 그래프로 그립니다. ECB는 주말과 공휴일에 고시하지 않아 그날은 점이 없고, 평균·최고·최저도 그 영업일 데이터로만 계산합니다. 차트를 불러오지 못하면 가짜 그래프 없이 안내 문구만 보여 줍니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>관심 통화 고정과 목표 환율은 어디에 저장되나요?</summary>
+            <div class="faq-a"><p>관심 통화 목록·고정 순서와 목표 환율(최대 10개)은 이 브라우저의 localStorage에만 저장되며 서버로 전송되지 않습니다. 목표 환율은 현재 환율과 비교해 도달·미도달 배지를 보여 주고, 환율 데이터가 없으면 ‘기준일 데이터 없음’으로 표시합니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>주말이나 공휴일에 보이는 환율은 언제 기준인가요?</summary>
+            <div class="faq-a"><p>유럽중앙은행(ECB) 기준 환율은 영업일에만 고시되므로 주말·공휴일에는 직전 영업일(보통 금요일) 환율이 그대로 이어집니다. 카드의 기준일과 차트의 마지막 날짜를 함께 확인해 주세요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>해외직구 세금도 이 환율로 계산하나요?</summary>
+            <div class="faq-a"><p>아니요. 해외직구 세금은 시장 환율이 아니라 관세청이 매주 고시하는 과세환율(일요일~토요일 적용)로 계산합니다. 이 사이트의 환율은 참고용 시장 환율이니 세액은 관세청 유니패스의 주간환율과 예상세액 조회에서 확인하세요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>환율 계산은 어떻게 하나요?</summary>
+            <div class="faq-a"><p>금액을 입력하고 통화를 고르면 외화→원, 원→외화 두 방향으로 바로 환산합니다. 금액 프리셋 칩(10·100·1,000 또는 1만·10만·50만·100만)을 누르면 빠르게 바꿀 수 있고, 일본 엔은 100엔당 기준 설명을 함께 보여 줍니다. 계산에는 화면에 표시 중인 환율(또는 마지막 저장 환율)이 쓰입니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>환전 우대율 90%는 실제로 얼마나 아끼는 건가요?</summary>
+            <div class="faq-a"><p>우대율 90%는 환율을 90% 깎아 준다는 뜻이 아니라 은행이 매매기준율에 붙이는 환전 수수료(스프레드)의 90%를 면제해 준다는 뜻이에요. 예를 들어 매매기준율 1,300원, 스프레드 1.75%인 미국 달러 1,000달러를 살 때 우대가 없으면 수수료가 22,750원이지만 90% 우대를 받으면 2,275원만 내고 20,475원을 아낍니다. 위 환전 우대율 절약액 계산기에서 통화와 금액을 바꿔 바로 확인할 수 있어요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>해외결제 때 원화로 결제하면 왜 손해일 수 있나요?</summary>
+            <div class="faq-a"><p>해외 가맹점에서 원화로 청구하는 DCC(자국통화결제)를 고르면 국제브랜드 환율 대신 가맹점이 정한 환율과 수수료가 붙어 같은 물건도 더 비싸게 결제될 수 있어요. 결제 단말에 원화 금액이 표시돼도 현지 통화 결제를 선택하는 편이 일반적으로 유리하며, 해외결제 카드 수수료는 국제브랜드 수수료와 카드사 해외서비스 수수료를 합쳐 계산하세요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>수수료 0% 트래블카드는 일반 카드와 뭐가 다른가요?</summary>
+            <div class="faq-a"><p>일반 신용카드는 해외에서 쓰면 국제브랜드 수수료(보통 1.0~1.1%)와 카드사 해외서비스 수수료(보통 0.18~0.25%)가 붙어 결제 금액의 약 1.2~1.3%가 더 청구돼요. 트래블월렛·트래블로그 같은 트래블카드는 이런 해외결제 수수료를 면제하는 대신 충전 시점 환율과 스프레드, 이용 조건이 상품마다 다르니 함께 비교해 보세요.</p></div>
+          </details>
+        </div>
+      </details>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-bottom" aria-hidden="true"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공되며 환율은 참고용 정보입니다.</span>
+    <span>최종 검토일 2027-01-02</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>환율은 외부 환율 API에서 받아 브라우저에서 표시하며, 입력한 금액은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="./core.js?v=11" defer></script>
+<script src="./app.js?v=11" defer></script>
+<script src="./pwa.js?v=11" defer></script>
+</body>
+</html>
