@@ -401,7 +401,7 @@ def main():
             check(f'href="{href}"' in txt and f'>{label}</a>' in txt, f"{pname}: 문맥 상호 링크 {label}")
         check(txt.count('class="context-links"') == 1 and 'class="context-links-title">함께 쓰면 좋은 도구<' in txt, f"{pname}: 문맥 상호 링크 1줄 카드 1개")
         check("최종 검토일 2027-01-02" in txt and "© 2027 모두닷." in txt and "© 2026" not in txt, f"{pname}: © 2027 · 최종 검토일 2027-01-02")
-        check("?v=10" not in txt and "?v=11" in txt, f"{pname}: ?v=11 캐시 버스팅")
+        check("?v=10" not in txt and "?v=12" in txt, f"{pname}: ?v=12 캐시 버스팅")
     for pname in policy_pages + ["404.html"]:
         txt = (ROOT / pname).read_text(encoding="utf-8")
         check('class="ad-slot"' not in txt, f"{pname}: 광고 슬롯 0개")
@@ -418,13 +418,13 @@ def main():
     print("== PWA (오프라인 캐시 · 개별 앱 설치 UI 없음) ==")
     check(not (ROOT / "manifest.json").exists(), "PWA: 개별 manifest.json 없음")
     sw_js = (ROOT / "sw.js").read_text(encoding="utf-8")
-    check("const VERSION = 'v11';" in sw_js, "PWA sw.js: VERSION v11")
+    check("const VERSION = 'v12';" in sw_js, "PWA sw.js: VERSION v12")
     check("const CACHE = 'modudot-exchange-' + VERSION;" in sw_js, "PWA sw.js: 캐시 이름 modudot-exchange-")
     pwa_core = re.findall(r"'\./[^']*'", sw_js.split("const CORE = [")[1].split("];")[0])
     check(len(pwa_core) >= 12 and all(c == "'./'" or (ROOT / c.strip("'").lstrip("./").split("?")[0]).exists() for c in pwa_core),
           f"PWA sw.js: 프리캐시 CORE {len(pwa_core)}개 모두 로컬 파일 존재")
-    check("'./guide-exchange-rate.html'" in pwa_core and "'./core.js?v=11'" in pwa_core and "'./app.js?v=11'" in pwa_core and "'./styles.css?v=11'" in pwa_core and "'./pwa.js?v=11'" in pwa_core,
-          "PWA sw.js: CORE에 가이드·core·app·styles·pwa (?v=11) 포함")
+    check("'./guide-exchange-rate.html'" in pwa_core and "'./core.js?v=12'" in pwa_core and "'./app.js?v=12'" in pwa_core and "'./styles.css?v=12'" in pwa_core and "'./pwa.js?v=12'" in pwa_core,
+          "PWA sw.js: CORE에 가이드·core·app·styles·pwa (?v=12) 포함")
     check("const isCode = request.destination === 'style' || request.destination === 'script';" in sw_js and "if (isCode)" in sw_js,
           "PWA sw.js: CSS·JS network-first")
     check("manifest.json" not in sw_js, "PWA sw.js: manifest.json 없음")
@@ -438,8 +438,8 @@ def main():
         check(not ('rel="manifest"' in body or 'apple-mobile-web-app' in body or 'pwa-install-bar' in body),
               f"PWA {pname}: 개별 manifest·설치 바 없음")
         check('<link rel="apple-touch-icon" href="./apple-touch-icon.png">' in body
-              and '<script src="./pwa.js?v=11" defer></script>' in body,
-              f"PWA {pname}: apple 아이콘·pwa.js?v=11 연결")
+              and '<script src="./pwa.js?v=12" defer></script>' in body,
+              f"PWA {pname}: apple 아이콘·pwa.js?v=12 연결")
         check('class="pwa-install-btn" href="https://modudot.com/install"' in body and 'pwaInstallTip' not in body and 'pwaInstallBtn' not in body,
               f"PWA {pname}: 헤더 [↓ 설치] https://modudot.com/install 고정 링크")
 

@@ -11,7 +11,7 @@
  *    '실시간 아님' 표시와 함께 보여 줍니다.
  *  - 캐시 이름에 버전을 붙여, 새 워커가 설치되면 옛 캐시는 지웁니다.
  */
-const VERSION = 'v11';
+const VERSION = 'v12';
 const CACHE = 'modudot-exchange-' + VERSION;
 
 const CORE = [
@@ -21,10 +21,10 @@ const CORE = [
   './about.html',
   './privacy.html',
   './terms.html',
-  './styles.css?v=11',
-  './core.js?v=11',
-  './app.js?v=11',
-  './pwa.js?v=11',
+  './styles.css?v=12',
+  './core.js?v=12',
+  './app.js?v=12',
+  './pwa.js?v=12',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
